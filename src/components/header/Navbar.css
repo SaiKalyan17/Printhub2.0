@@ -1,0 +1,139 @@
+/* NAVBAR WRAPPER */
+.nav-container {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 12px 16px;
+  position: relative;
+}
+
+/* LOGO */
+.nav-logo img {
+  width: 40px;
+   background-color: #1d3557;
+   padding: 10px;
+   border-radius: 30px;
+}
+
+/* TITLE */
+.nav-title {
+  text-align: center;
+  color: antiquewhite;
+  background-color: #1d3557;
+  margin-left: 10px ;
+  margin-right: 10px ;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.nav-title h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+/* MENU AREA */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  background-color: #1d3557;
+  padding: 10px;
+  border-radius: 30px;
+  padding-right: 30px;
+
+}
+
+/* DESKTOP MENU */
+.menu-list {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+}
+
+.menu-list li {
+  color: antiquewhite;
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.menu-list li:hover {
+  color: #e63946;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 24px;
+  height: 3px;
+  background: antiquewhite;
+  transition: 0.3s;
+}
+
+/* HAMBURGER ANIMATION */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* MOBILE MENU */
+.mobile-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #1d3557;
+  list-style: none;
+  padding: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.mobile-menu li {
+  padding: 14px;
+  text-align: center;
+  color: antiquewhite;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-menu li:hover {
+  background-color: #e63946;
+}
+
+.mobile-menu.show {
+  max-height: 300px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav-menu{
+        padding-right: 10px;
+    }
+  .menu-list {
+    display: none;
+    
+  }
+
+  .hamburger {
+    display: flex;
+    
+  }
+
+  .nav-title h1 {
+    font-size: 16px;
+  }
+}

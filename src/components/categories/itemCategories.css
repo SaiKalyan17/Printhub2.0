@@ -1,0 +1,107 @@
+.ph-categories {
+  padding: 4rem 6%;
+  background: #050b1a;
+  color: #fff;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.ph-categories.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ph-title {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  text-align: center;
+  margin-bottom: 3rem;
+  background: linear-gradient(90deg, #00e5ff, #ff9800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== DESKTOP GRID ===== */
+.ph-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.ph-card {
+  background: #0b132a;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+.ph-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 25px 60px rgba(0, 229, 255, 0.25);
+}
+
+/* Image placeholder */
+.ph-img-placeholder {
+  height: 140px;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #00e5ff, #ff9800);
+}
+
+.ph-card h3 {
+  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+}
+
+.ph-card p {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+/* ===== MOBILE FLIP VIEW ===== */
+.ph-mobile {
+  display: none;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.ph-mobile-card {
+  width: 100%;
+  max-width: 320px;
+  background: #0b132a;
+  border-radius: 18px;
+  padding: 1.5rem;
+  text-align: center;
+  animation: flip 0.8s ease;
+}
+
+/* Flip animation */
+@keyframes flip {
+  0% {
+    opacity: 0;
+    transform: rotateY(90deg);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .ph-grid {
+    display: none;
+  }
+
+  .ph-mobile {
+    display: flex;
+  }
+
+  /* Disable hover effects on mobile */
+  .ph-card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}
