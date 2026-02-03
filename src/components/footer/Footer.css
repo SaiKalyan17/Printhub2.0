@@ -1,0 +1,78 @@
+.footer {
+  background: #0f0f0f;
+  color: #eaeaea;
+  padding: 3rem 1.5rem 1rem;
+  font-family: "Inter", sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Sections */
+.footer-section h3 {
+  color: #ffb703;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section li {
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-section li:hover {
+  color: #ffb703;
+}
+
+/* Brand */
+.brand h2 {
+  color: #ffb703;
+  font-size: 1.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.brand p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cfcfcf;
+}
+
+/* Contact icons spacing */
+.contact li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  border-top: 1px solid #222;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .footer {
+    text-align: center;
+  }
+
+  .contact li {
+    justify-content: center;
+  }
+}
