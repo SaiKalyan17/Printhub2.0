@@ -32,7 +32,7 @@ export default function BusinessCards() {
         {cards.map((card, index) => (
           <div
             key={card.id}
-            className="ph-card-img float"
+            className="ph-card-img float hover-effect"
             style={{ animationDelay: `${index * 0.4}s` }}
           >
             <img src={card.image} alt="Business Card Design" />
