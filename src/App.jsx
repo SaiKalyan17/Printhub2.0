@@ -1,5 +1,5 @@
 import './App.css'
-import BusinessCards from './components/businesscards/businesCards'
+import BusinessCards from './components/businessCards/businesCards'
 import ItemCategories from './components/categories/itemCategories'
 import Footer from './components/footer/Footer'
 import Navbar from './components/header/Navbar'
