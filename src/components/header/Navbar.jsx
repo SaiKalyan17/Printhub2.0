@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
@@ -20,10 +21,10 @@ function Navbar() {
       <div className="nav-menu">
         {/* Desktop Menu */}
         <ul className="menu-list">
-          <li>Home</li>
-          <li>Services</li>
-          <li>About</li>
-          <li>Contact</li>
+          <li><Link to = "/">Home </Link></li>
+          <li> <Link to = "/service"> Services</Link> </li>
+          <li> <Link to = "/about"> About</Link></li>
+          <li><Link to = "/"> Contact </Link></li>
         </ul>
 
         {/* Hamburger */}
@@ -39,11 +40,17 @@ function Navbar() {
 
       {/* Mobile Dropdown */}
       <ul className={`mobile-menu ${open ? "show" : ""}`}>
-        <li onClick={() => setOpen(false)}>Home</li>
-        <li onClick={() => setOpen(false)}>Services</li>
-        <li onClick={() => setOpen(false)}>About</li>
-        <li onClick={() => setOpen(false)}>Contact</li>
-      </ul>
+  <li>
+    <Link to="/" onClick={() => setOpen(false)}>Home</Link>
+  </li>
+  <li>
+    <Link to="/service" onClick={() => setOpen(false)}>Services</Link>
+  </li>
+  <li>
+    <Link to="/about" onClick={() => setOpen(false)}>About</Link>
+  </li>
+  <li>Contact</li>
+</ul>
     </nav>
   );
 }

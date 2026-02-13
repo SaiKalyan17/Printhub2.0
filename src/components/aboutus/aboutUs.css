@@ -1,0 +1,74 @@
+.ph-about {
+  padding: 5rem 6%;
+  background: #050b1a;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Soft glow background effect */
+.ph-about::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.08), transparent 70%);
+  top: -150px;
+  left: -150px;
+}
+
+.ph-about-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.ph-about-title {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #00e5ff, #ff9800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ph-about-subtitle {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 3rem;
+}
+
+/* Cards Section */
+.ph-about-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.ph-about-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+  padding: 2rem;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.ph-about-card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: #00e5ff;
+}
+
+.ph-about-card p {
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Hover Effect */
+.ph-about-card:hover {
+  transform: translateY(-10px);
+  border-color: #ff9800;
+  box-shadow: 0 0 25px rgba(255, 152, 0, 0.3);
+}

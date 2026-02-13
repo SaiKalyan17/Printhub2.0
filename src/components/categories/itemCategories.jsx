@@ -123,42 +123,44 @@
 //   );
 // }
 import { useState } from "react";
-import card1 from "../../assets/cards/card1.png";
-import card2 from "../../assets/cards/card2.png";
-import card3 from "../../assets/cards/card3.png";
-import card4 from "../../assets/cards/card4.png";
+import item1 from "../../assets/Items/Bcards.jpeg";
+import item6 from "../../assets/Items/brochure.png";
+import item2 from "../../assets/Items/certificates.jpeg";
+import item3 from "../../assets/Items/Flyers.jpeg";
+import item4 from "../../assets/Items/letter.jpeg";
+import item5 from "../../assets/Items/poster.jpeg";
 import "./itemCategories.css";
 
 const categories = [
   {
     title: "Business Cards",
     desc: "Matt, Gloss, Textured, Spot UV, Embossed, Rounded Corners",
-    img: card1,
+    img: item1,
   },
   {
     title: "Letterheads",
     desc: "Corporate & professional letterheads",
-   img: card2,
+   img: item4,
   },
   {
     title: "Flyers",
     desc: "Promotional & marketing flyers",
-    img: card3,
+    img: item3,
   },
   {
     title: "Brochures",
     desc: "Bi-fold, Tri-fold, Multi-page",
-    img: card4,
+    img: item6,
   },
   {
     title: "Posters",
     desc: "A3, A2, A1 & Custom sizes",
-    img: card4,
+    img: item5,
   },
   {
     title: "Certificates & Award Sheets",
     desc: "Premium paper & finishing",
-   img: card4,
+   img: item2,
   },
 ];
 

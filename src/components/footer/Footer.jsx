@@ -43,7 +43,7 @@ function Footer() {
           <h3>Contact</h3>
           <ul className="contact">
             <li>📍 Hyderabad, India</li>
-            <li>📞 +91 9XXXXXXXXX</li>
+            <li>📞 +91 7396832456</li>
             <li>✉️ support@theprinthub.in</li>
           </ul>
         </div>

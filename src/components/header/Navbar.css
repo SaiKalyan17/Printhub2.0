@@ -17,6 +17,15 @@
    padding: 10px;
    border-radius: 30px;
 }
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Optional: remove blue color on visited links */
+a:visited {
+  color: inherit;
+}
 
 /* TITLE */
 .nav-title {
